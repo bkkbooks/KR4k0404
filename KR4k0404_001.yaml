@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4k0404/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 鄭緝孝子傳鄭緝孝子傳隱之字處默少有孝行遭母喪哀毀過禮時與太常韓康伯鄰居康伯母揚州刺史殷浩之妹聰明婦人也隱之每哭康伯母輒輟事流涕悲不自勝終其喪如此謂康伯曰汝後若居銓衡當用此輩人後康伯為吏部尚書乃進用之世說新語注
+  hash: sha256:8c5429deba1451b0c93621226f344f644f713848a7c7d9a11486e00800070fe8
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR4k0404_CHANT_001-1a.1-h}
+metadata:
+  title: 孝子傳
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0404.xml
+hash: sha256:806897e0e54f66ac95ac5a921915398cc4846de3dc850fb3fa0f913706bef89e
