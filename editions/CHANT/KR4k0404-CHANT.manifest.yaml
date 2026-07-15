@@ -21,7 +21,13 @@ assets:
   markers:
   - {seq: 1, role: markers, filename: assets/KR4k0404_001-CHANT.markers.yaml, hash: 'sha256:f5341377662c7f0012b996f6e8bafdcd64b0e61a386c648b72b64f126a3ce35e'}
 table_of_contents:
-- ref: {seq: 1, marker_id: KR4k0404_CHANT_001-1a.1-h, span: [body, 0, 104]}
+- ref:
+    seq: 1
+    marker_id: KR4k0404_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 104
   label: 鄭緝孝子傳
   type: section
   level: 1
